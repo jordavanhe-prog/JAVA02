@@ -11,6 +11,12 @@
         "nombre": "Administración de Empresas",
         "facultad": "Ciencias Administrativas"
       }
+    ,
+      {
+        "codigo": "CAR-003 | Nombre: Psicolog�a Infantil y Psicorrehabilitaci�n | Facultad: Ciencias Psicol�gicas",
+        "nombre": "Psicolog�a Cl�nica",
+        "facultad": "Ciencias Psicol�gicas"
+      }
     ],
     "Asignaturas": [
       {
