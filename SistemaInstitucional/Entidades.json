@@ -1,0 +1,124 @@
+{
+  "SistemaInstituto": {
+    "Carreras": [
+      {
+        "codigo": "CAR-001",
+        "nombre": "Desarrollo de Software",
+        "facultad": "Tecnologías de la Información"
+      },
+      {
+        "codigo": "CAR-002",
+        "nombre": "Administración de Empresas",
+        "facultad": "Ciencias Administrativas"
+      }
+    ],
+    "Asignaturas": [
+      {
+        "codigo": "ASG-101",
+        "nivel": "Segundo Nivel",
+        "horas_totales": 120
+      },
+      {
+        "codigo": "ASG-102",
+        "nivel": "Tercer Nivel",
+        "horas_totales": 96
+      }
+    ],
+    "Estudiantes": [
+      {
+        "codigo": "EST-202601",
+        "nombre": "Jordan David",
+        "nivel": "Segundo Nivel"
+      },
+      {
+        "codigo": "EST-202602",
+        "nombre": "María Fernanda",
+        "nivel": "Tercer Nivel"
+      }
+    ],
+    "Matriculas": [
+      {
+        "numeroMatricula": "MAT-0001",
+        "periodoAcademico": "2026-II",
+        "estudiante": "EST-202601"
+      },
+      {
+        "numeroMatricula": "MAT-0002",
+        "periodoAcademico": "2026-II",
+        "estudiante": "EST-202602"
+      }
+    ],
+    "Docentes": [
+      {
+        "tituloProfesional": "Ingeniero en Sistemas",
+        "especialidad": "Programación Orientada a Objetos",
+        "tipoContrato": "Tiempo Completo"
+      },
+      {
+        "tituloProfesional": "Magíster en Educación",
+        "especialidad": "Base de Datos",
+        "tipoContrato": "Medio Tiempo"
+      }
+    ],
+    "Aulas": [
+      {
+        "codigo": "LAB-01",
+        "capacidad": 30,
+        "tipo": "Laboratorio de Cómputo"
+      },
+      {
+        "codigo": "AUL-204",
+        "capacidad": 40,
+        "tipo": "Aula Teórica"
+      }
+    ],
+    "Horarios": [
+      {
+        "codigo": "HOR-01",
+        "dia": "Lunes y Miércoles",
+        "franjaHoraria": "18:00 - 20:00"
+      },
+      {
+        "codigo": "HOR-02",
+        "dia": "Martes y Jueves",
+        "franjaHoraria": "20:00 - 22:00"
+      }
+    ],
+    "Calificaciones": [
+      {
+        "codigoRegistro": "CAL-001",
+        "estudiante": "EST-202601",
+        "notaFinal": 9.5
+      },
+      {
+        "codigoRegistro": "CAL-002",
+        "estudiante": "EST-202602",
+        "notaFinal": 8.8
+      }
+    ],
+    "Asistencias": [
+      {
+        "codigo": "ASI-001",
+        "fecha": "2026-12-09",
+        "estado": "Presente"
+      },
+      {
+        "codigo": "ASI-002",
+        "fecha": "2026-12-09",
+        "estado": "Justificado"
+      }
+    ],
+    "PeriodosAcademicos": [
+      {
+        "codigo": "PER-2026-1",
+        "fechaInicio": "2026-05-04",
+        "estado": "Finalizado"
+      },
+      {
+        "codigo": "PER-2026-2",
+        "fechaInicio": "2026-10-12",
+        "estado": "Activo"
+      }
+    ]
+  }
+}
