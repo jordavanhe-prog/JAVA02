@@ -1,3 +1,4 @@
+package J_D;
 // Creación de la clase padre abstracta (Encapsulada, con validación centralizada y método abstracto), 
 // que obligan a las clases hijas a mostrar su información de forma ordenada sin repetir el código.
 // Método abstracto, declara una clase padre sin cuerpo ni código interno.

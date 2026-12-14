@@ -1,3 +1,4 @@
+package J_D;
 public class Estudiante extends EntidadBase {
 
     private String cedula;

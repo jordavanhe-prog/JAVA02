@@ -1,3 +1,4 @@
+package J_D;
 public class Asistencia extends EntidadBase {
 
     private String fecha;

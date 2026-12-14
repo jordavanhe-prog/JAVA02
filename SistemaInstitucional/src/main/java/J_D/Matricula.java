@@ -1,3 +1,4 @@
+package J_D;
 public class Matricula extends EntidadBase {
 
     private String periodoAcademico;

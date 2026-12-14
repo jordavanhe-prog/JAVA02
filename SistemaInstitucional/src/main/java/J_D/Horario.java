@@ -1,3 +1,4 @@
+package J_D;
 public class Horario extends EntidadBase {
 
     private String dia;

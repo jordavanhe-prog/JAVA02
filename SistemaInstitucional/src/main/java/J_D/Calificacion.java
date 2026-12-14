@@ -1,3 +1,4 @@
+package J_D;
 public class Calificacion extends EntidadBase {
 
     private String estudiante;

@@ -1,3 +1,4 @@
+package J_D;
 public class Carrera extends EntidadBase {
 
     // Declaración de los atributos (en el mismo orden que en Entidades.json)

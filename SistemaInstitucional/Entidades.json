@@ -50,6 +50,16 @@
         "modalidad": "Presencial",
         "id": 1,
         "codigo": "CAR-005"
+      },
+      {
+        "especialidad": "Odontolog�a",
+        "facultad": "Ciencias Odont�ligicas",
+        "descripcion": "Unidad acad�mica encargada de formar profesionales en salud bucodental, enfocados en prevenir, diagnosticar y tratar enfermedades de los dientes, enc�as, maxilares y estructuras asociadas",
+        "titulo_otorgado": "Odont�logo",
+        "total_creditos": "500",
+        "modalidad": "Presencial",
+        "id": 3,
+        "codigo": "CAR-006"
       }
     ],
     "Asignaturas": [

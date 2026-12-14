@@ -1,3 +1,4 @@
+package J_D;
 public class Asignatura extends EntidadBase {
     private String nivel;
     private String credito;

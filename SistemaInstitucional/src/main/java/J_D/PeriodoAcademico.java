@@ -1,3 +1,4 @@
+package J_D;
 public class PeriodoAcademico extends EntidadBase {
 
     private String nombre;

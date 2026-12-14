@@ -1,3 +1,4 @@
+package J_D;
 public class Aula extends EntidadBase {
 
     private String nombre;
